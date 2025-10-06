@@ -1,0 +1,359 @@
+{
+  "site": { "title": "BITIKA" },
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "contact": "Contact",
+    "pages": "Pages",
+    "signup": "Sign Up",
+    "signin": "Sign In",
+    "signout": "Sign Out"
+  },
+  "hero": { "title": "Build faster with BITIKA", "subtitle": "Next.js + Tailwind starter" },
+  "home": {
+    "heroTitle": "Innovative Digital Solutions for Your Business",
+    "heroDesc": "At Bitika, we specialize in delivering innovative and reliable digital solutions tailored to meet your needs. From software licensing to professional creative services, our priority is serving you with excellence. Join us as we redefine convenience and quality in the digital world.",
+    "exploreProducts": "Explore Our Products",
+    "contactUs": "Contact Us",
+    "trustedBy": "Trusted by businesses worldwide",
+    "softwareLicensing": "Software Licensing",
+    "creativeServices": "Creative Services",
+    "digitalSolutions": "Digital Solutions"
+  },
+  "contact": {
+    "title": "CONTACT US",
+    "heading": "Let's solve your digital challenges together.",
+    "remoteTitle": "Remote-First Service",
+    "remoteDesc": "We provide digital solutions worldwide through our remote-first approach",
+    "getInTouch": "Get In Touch",
+    "formTitle": "Tell us about your project",
+    "fullName": "Full Name*",
+    "fullNamePlaceholder": "Your Name",
+    "email": "Email*",
+    "emailPlaceholder": "your.email@example.com",
+    "phone": "Phone*",
+    "phonePlaceholder": "+1 (555) 123-4567",
+    "message": "Message*",
+    "messagePlaceholder": "Describe your project or requirements...",
+    "send": "Send Message"
+  },
+  "features": {
+    "subtitle": "Our Services",
+    "title": "Digital Solutions That Drive Success",
+    "paragraph": "At Bitika, we deliver comprehensive digital solutions designed to elevate your business. From software licensing to creative services, we provide the tools and expertise you need to thrive in the digital landscape."
+  },
+  "featuresData": {
+    "1": {
+      "title": "Software Licensing",
+      "paragraph": "Access premium software solutions with flexible licensing options. Get the tools you need to power your business with our comprehensive software portfolio.",
+      "btn": "Explore Products"
+    },
+    "2": {
+      "title": "Creative Services",
+      "paragraph": "Transform your vision into reality with our professional creative services. From design to development, we bring your ideas to life with exceptional quality.",
+      "btn": "View Portfolio"
+    },
+    "3": {
+      "title": "Digital Solutions",
+      "paragraph": "Comprehensive digital transformation services that streamline your operations and enhance your digital presence. We provide end-to-end solutions for modern businesses.",
+      "btn": "Get Started"
+    },
+    "4": {
+      "title": "24/7 Support",
+      "paragraph": "Round-the-clock customer support to ensure your success. Our dedicated team is always ready to help you with any questions or technical assistance you need.",
+      "btn": "Contact Support"
+    }
+  },
+  "faq": {
+    "subtitle": "FAQ",
+    "title": "Frequently Asked Questions",
+    "paragraph": "Find answers to common questions about our digital solutions, technical support, and services. If you don't see your question here, feel free to contact us."
+  },
+  "pricing": {
+    "subtitle": "Technical Support Plans",
+    "title": "Choose Your Support Plan",
+    "paragraph": "Get the technical support you need with our flexible plans. From monthly subscriptions to per-problem solutions, we have the right plan for your needs.",
+    "additional": {
+      "subtitle": "Additional Services",
+      "title": "Other Digital Solutions",
+      "paragraph": "Beyond technical support, we offer specialized services to help your business thrive in the digital world."
+    },
+    "bestValue": "Best Value",
+    "whatsIncluded": "What's Included",
+    "getStarted": "Get Started",
+    "period": {
+      "monthly": "Per Month",
+      "yearly": "Per Year",
+      "problem": "Per Issue",
+      "service": "Per Service"
+    },
+    "service_software_licensing": {
+      "nickname": "Software Solutions",
+      "offers": [
+        "Microsoft 365 Licenses",
+        "Windows Pro Activation",
+        "Software Installation Support",
+        "License Management",
+        "Technical Documentation",
+        "Email Support"
+      ]
+    },
+    "service_technical_support_monthly": {
+      "nickname": "Monthly Support",
+      "offers": [
+        "Unlimited Remote Support",
+        "PC & Phone Troubleshooting",
+        "System Optimization",
+        "Virus & Malware Removal",
+        "Software Installation",
+        "24/7 Email Support"
+      ]
+    },
+    "service_technical_support_yearly": {
+      "nickname": "Yearly Support",
+      "offers": [
+        "Everything in Monthly Plan",
+        "Priority Support Queue",
+        "On-site Visits (if needed)",
+        "Hardware Diagnostics",
+        "Network Setup & Configuration",
+        "Data Backup Solutions"
+      ]
+    },
+    "service_technical_support_problem": {
+      "nickname": "Per Problem",
+      "offers": [
+        "Single Issue Resolution",
+        "Remote Diagnosis",
+        "Step-by-step Solution",
+        "Follow-up Support (7 days)",
+        "Documentation Provided",
+        "Quick Response Time"
+      ]
+    },
+    "service_creative_solutions": {
+      "nickname": "Creative Services",
+      "offers": [
+        "Video Editing",
+        "Photo Editing",
+        "Graphic Design",
+        "Brand Identity",
+        "Marketing Materials",
+        "Unlimited Revisions"
+      ]
+    }
+  },
+  "faqEntries": {
+    "q1": {
+      "question": "What types of technical support do you provide?",
+      "answer": "We offer comprehensive technical support including PC and phone repair, system troubleshooting, virus removal, software installation, network setup, and web development services. Our support is available remotely and on-site when needed."
+    },
+    "q2": {
+      "question": "How quickly can you resolve my technical issues?",
+      "answer": "Response times vary by plan: Monthly and Yearly plans get priority support with 24-hour response, while Per Problem service typically responds within 48 hours. Most issues are resolved within 1-3 business days depending on complexity."
+    },
+    "q3": {
+      "question": "Do you provide Microsoft 365 and Windows licenses?",
+      "answer": "Yes, we provide authentic Microsoft 365 Business Premium licenses and Windows 11 Pro licenses. All licenses are legitimate and come with full Microsoft support and updates. We handle the installation and activation process for you."
+    },
+    "q4": {
+      "question": "What creative services do you offer?",
+      "answer": "Our creative services include professional video editing, photo editing, graphic design, brand identity development, and marketing materials creation. We work with various formats and provide unlimited revisions to ensure your satisfaction."
+    },
+    "q5": {
+      "question": "How does your remote-first approach work?",
+      "answer": "As a remote-first company, we provide most of our services online through secure remote access tools. This allows us to serve clients worldwide efficiently while maintaining high-quality service standards. On-site visits are available when necessary."
+    },
+    "q6": {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept various payment methods including credit cards, PayPal, bank transfers, and digital payment platforms. Payment terms vary by service: software licenses are typically paid upfront, while support plans can be billed monthly or yearly."
+    }
+  }
+ ,
+  "testimonials": {
+    "subtitle": "Testimonials",
+    "title": "What Our Clients Say",
+    "paragraph": "Discover how Bitika has transformed businesses with our innovative digital solutions. Our clients share their success stories and the impact we've made on their digital transformation journey.",
+    "items": {
+      "q1": {
+        "name": "Sarah Johnson",
+        "designation": "CEO @ TechStart Solutions",
+        "content": "Bitika transformed our digital infrastructure completely. Their team delivered exceptional web development and mobile app solutions that increased our productivity by 300%. Highly professional and innovative approach."
+      },
+      "q2": {
+        "name": "Michael Chen",
+        "designation": "CTO @ Digital Innovations Inc",
+        "content": "Outstanding digital solutions! Bitika's team helped us modernize our entire tech stack. Their problem-solving approach and technical expertise exceeded our expectations. We've seen remarkable improvements in our operations."
+      },
+      "q3": {
+        "name": "Emily Rodriguez",
+        "designation": "Founder @ Creative Agency Pro",
+        "content": "Working with Bitika was a game-changer for our business. Their graphic design and digital solutions elevated our brand presence significantly. Professional, creative, and results-driven team that delivers excellence."
+      }
+    }
+  },
+  "team": {
+    "subtitle": "Our Team",
+    "title": "Meet Our Expert Team",
+    "paragraph": "Our dedicated team of 5 professionals brings together diverse expertise in full-stack development, graphic design, administration, and marketing. We work collaboratively to deliver exceptional digital solutions tailored to your needs.",
+    "items": {
+      "1": { "name": "WALID EL BASSOURI", "designation": "Full Stack Development Lead & Co-founder" },
+      "2": { "name": "Full Stack Developer & Co-founder", "designation": "Full Stack Development Lead" },
+      "3": { "name": "Graphic Designer & Co-founder", "designation": "Creative Design Lead" },
+      "4": { "name": "Administration Lead", "designation": "Administrative Operations Manager" },
+      "5": { "name": "Marketing Lead", "designation": "Marketing & Communications Manager" }
+    }
+  },
+  "callToAction": {
+    "titleLine1": "Ready to Solve Your",
+    "titleLine2": "Digital Challenges?",
+    "paragraph": "Transform your business with our innovative digital solutions. From IT support to web development, we provide comprehensive services tailored to your needs.",
+    "ctaPrimary": "Get Free Consultation",
+    "ctaSecondary": "View Our Services"
+  },
+  "about": {
+    "title": "Your Partner in Digital Success",
+    "paragraph": "In today's fast-paced digital world, managing your technical and creative needs shouldn't be a hassle. That's why we created ",
+    "paragraph2": " - a remote-first digital drop-servicing platform designed to simplify your life with innovative solutions delivered seamlessly online. At © Bitika, we are more than just a service provider - we are your partner in digital success. We believe in empowering individuals and businesses to thrive in a digital-first world, whether you're a startup, a small business, or an individual with a creative project.",
+    "cta": "Get Started Today"
+  },
+  "notfound": {
+    "heading": "We Can't Seem to Find The Page You're Looking For.",
+    "paragraph": "Oops! The page you are looking for does not exist. It might have been moved or deleted.",
+    "home": "Go To Home"
+  },
+  
+  "footer": {
+    "about": "Bitika delivers innovative digital solutions and problem resolution services. We transform your business challenges into technological opportunities.",
+    "quickLinks": "Quick Links",
+    "features": "Features",
+    "aboutUs": "About Us",
+    "ourTeam": "Our Team",
+    "ourServices": "Our Services",
+    "webDevelopment": "Web Development",
+    "mobileApps": "Mobile Apps",
+    "digitalSolutions": "Digital Solutions",
+    "consulting": "Consulting",
+    "contactInfo": "Contact Info",
+    "newsletter": "Newsletter",
+    "newsDesc": "Stay updated with our latest digital solutions and tech insights.",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "copyright": "All rights reserved."
+  }
+  ,
+  "product": {
+    "search": {
+      "placeholder": "Search products...",
+      "button": "Search Products",
+      "suggestionsLabel": "Search suggestions:",
+      "suggestions": [
+        "wireless headphones",
+        "smart watch",
+        "coffee maker",
+        "yoga mat",
+        "charging pad",
+        "organic cotton"
+      ]
+    },
+    "filters": {
+      "title": "Filters",
+      "clear": "Clear All",
+      "category": "Category",
+      "priceRange": "Price Range",
+      "minPlaceholder": "Min",
+      "maxPlaceholder": "Max",
+      "to": "to",
+      "rangeText": "Range: $0 - $1000+",
+      "minimumRating": "Minimum Rating",
+      "upSuffix": "& Up",
+      "availability": "Availability",
+      "inStockOnly": "In Stock Only",
+      "featuredProducts": "Featured Products",
+      "tags": "Tags",
+      "tagsList": [
+        "wireless", "bluetooth", "noise-cancellation", "premium",
+        "fitness", "smartwatch", "gps", "heart-rate",
+        "coffee", "kitchen", "programmable", "thermal",
+        "yoga", "eco-friendly", "non-slip",
+        "charging", "qi", "fast-charge",
+        "organic", "cotton", "sustainable", "casual"
+      ]
+    },
+    "grid": {
+      "title": "Products",
+      "showing": "Showing {from}-{to} of {total} products",
+      "sortLabel": "Sort by:",
+      "sort": {
+        "featured": "Featured",
+        "newest": "Newest",
+        "priceLow": "Price: Low to High",
+        "priceHigh": "Price: High to Low",
+        "rating": "Highest Rated",
+        "name": "Name A-Z"
+      },
+      "previous": "Previous",
+      "next": "Next",
+      "noProductsTitle": "No products found",
+      "noProductsMessage": "Try adjusting your search or filter criteria."
+    },
+    "card": {
+      "badges": {
+        "new": "NEW",
+        "sale": "SALE",
+        "featured": "FEATURED"
+      },
+      "quickView": "Quick View",
+      "inStock": "✓ In Stock",
+      "outOfStock": "✗ Out of Stock",
+      "addToCart": "Add to Cart"
+    },
+    "detail": {
+      "breadcrumbs": {
+        "products": "Products"
+      },
+      "quantityLabel": "Quantity:",
+      "tabs": {
+        "features": "Features",
+        "specifications": "Specifications",
+        "reviews": "Reviews"
+      },
+      "keyFeatures": "Key Features"
+    }
+  }
+  ,
+  "auth": {
+    "or": "OR",
+    "social": {
+      "google": "Sign in with Google",
+      "github": "Sign in with Github"
+    },
+    "signin": {
+      "emailPlaceholder": "Email",
+      "passwordPlaceholder": "Password",
+      "button": "Sign In",
+      "forgotPassword": "Forget Password?",
+      "notMember": "Not a member yet?",
+      "success": "Login successful"
+    },
+    "signup": {
+      "personalInfo": "Personal Information",
+      "businessInfo": "Business Information",
+      "projectType": "Project Type",
+      "budgetRange": "Budget Range",
+      "timeline": "Timeline",
+      "security": "Security",
+      "createPassword": "Create Password *",
+      "createButton": "Create Bitika Account",
+      "fullName": "Full Name *",
+      "email": "Email Address *",
+      "success": "Welcome to Bitika! Account created successfully",
+      "join": "Join Bitika - Digital Solutions Platform",
+      "createAccount": "Create Your Account",
+      "getStarted": "Get started with our digital solutions services",
+      "link": "Sign Up"
+    }
+  }
+}

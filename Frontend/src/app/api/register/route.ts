@@ -4,7 +4,17 @@ import { prisma } from "@/utils/prismaDB";
 
 export async function POST(request: any) {
   const body = await request.json();
-  const { name, email, password } = body;
+  const { 
+    name, 
+    email, 
+    password, 
+    company, 
+    phone, 
+    role, 
+    projectType, 
+    budget, 
+    timeline 
+  } = body;
 
   if (!name || !email || !password) {
     return NextResponse.json("Missing Fields", { status: 400 });
@@ -27,6 +37,13 @@ export async function POST(request: any) {
       name,
       email: email.toLowerCase(),
       password: hashedPassword,
+      // Bitika Business Fields
+      company: company || null,
+      phone: phone || null,
+      role: role || 'client',
+      projectType: projectType || null,
+      budget: budget || null,
+      timeline: timeline || null,
     },
   });
 

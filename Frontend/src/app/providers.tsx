@@ -4,6 +4,8 @@ import { SessionProvider } from "next-auth/react";
 import { ThemeProvider } from "next-themes";
 import { PropsWithChildren } from "react";
 import { Toaster } from "react-hot-toast";
+import { TranslationProvider } from "@/i18n/TranslationProvider";
+import { DEFAULT_LOCALE } from "@/i18n/dictionaries";
 
 export default function Providers({ children }: PropsWithChildren) {
   return (
@@ -14,8 +16,9 @@ export default function Providers({ children }: PropsWithChildren) {
         defaultTheme="light"
       >
         <Toaster />
-
-        {children}
+        <TranslationProvider initialLocale={DEFAULT_LOCALE}>
+          {children}
+        </TranslationProvider>
       </ThemeProvider>
     </SessionProvider>
   );

@@ -1,12 +1,17 @@
 export default function Head() {
   return (
     <>
-      <title>
-      Play Next.js - SaaS Starter Kit and Boilerplate for Next.js
-      </title>
-      <meta content="width=device-width, initial-scale=1" name="viewport" />
-      <meta name="description" content="This SaaS Boilerplate and Starter Kit for Next.js is designed specifically for SaaS startups. It's a free resource complete with all the necessary integrations, pages, and components you require to build and launch a comprehensive SaaS website with robust features." />
+      <title>BITIKA</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <meta name="description" content="BITIKA website" />
+
+      {/* Favicon and icons served from /public */}
       <link rel="icon" href="/images/favicon.ico" />
+      <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+      <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+      <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+      <link rel="manifest" href="/site.webmanifest" />
+      <meta name="theme-color" content="#ffffff" />
     </>
   );
 }

@@ -2,8 +2,10 @@
 import SectionTitle from "../Common/SectionTitle";
 import PricingBox from "./PricingBox";
 import { pricingData } from "@/stripe/pricingData";
+import { useTranslation } from "@/i18n/TranslationProvider";
 
 const Pricing = () => {
+  const { t } = useTranslation();
   return (
     <section
       id="pricing"
@@ -12,15 +14,32 @@ const Pricing = () => {
       <div className="container">
         <div className="mb-[60px]">
           <SectionTitle
-            subtitle="Pricing Table"
-            title="Our Pricing Plan"
-            paragraph="There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration in some form."
+            subtitle={t("pricing.subtitle")}
+            title={t("pricing.title")}
+            paragraph={t("pricing.paragraph")}
+            center
+          />
+        </div>
+
+        {/* Technical Support Plans */}
+        <div className="-mx-4 flex flex-wrap justify-center mb-16">
+          {pricingData.filter(product => product.nickname.includes("Support") || product.nickname.includes("Problem")).map((product, i) => (
+            <PricingBox key={i} product={product} />
+          ))}     
+        </div>
+
+        {/* Other Services Section */}
+        <div className="mb-[60px]">
+          <SectionTitle
+            subtitle={t("pricing.additional.subtitle")}
+            title={t("pricing.additional.title")}
+            paragraph={t("pricing.additional.paragraph")}
             center
           />
         </div>
 
         <div className="-mx-4 flex flex-wrap justify-center">
-          {pricingData.map((product, i) => (
+          {pricingData.filter(product => !product.nickname.includes("Support") && !product.nickname.includes("Problem")).map((product, i) => (
             <PricingBox key={i} product={product} />
           ))}     
         </div>

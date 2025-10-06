@@ -1,7 +1,9 @@
 import React from "react";
 import { signIn } from "next-auth/react";
+import { useTranslation } from "@/i18n/TranslationProvider";
 
 const SocialSignIn = () => {
+  const { t } = useTranslation();
   return (
     <>
       <button
@@ -44,7 +46,7 @@ const SocialSignIn = () => {
             </clipPath>
           </defs>
         </svg>
-        Sign in with Google
+        {t("auth.social.google", "Sign in with Google")}
       </button>
 
       <button
@@ -63,7 +65,7 @@ const SocialSignIn = () => {
             fill="currentColor"
           />
         </svg>
-        Sign in with Github
+        {t("auth.social.github", "Sign in with Github")}
       </button>
     </>
   );

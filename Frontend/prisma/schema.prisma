@@ -2,9 +2,8 @@
 // learn more about it in the docs: https://pris.ly/d/prisma-schema
 
 datasource db {
-  provider          = "postgresql"
-  url               = env("DATABASE_URL")
-  shadowDatabaseUrl = env("SHADOW_DATABASE_URL") // Only needed when using a cloud provider that doesn't support the creation of new databases, like Heroku. Learn more: https://pris.ly/d/migrate-shadow
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
 }
 
 generator client {
@@ -47,6 +46,17 @@ model User {
   password              String?
   passwordResetToken    String?   @unique
   passwordResetTokenExp DateTime?
+  
+  // Bitika Business Fields
+  company               String?
+  phone                 String?
+  role                  String?   @default("client")  // client, admin, developer
+  projectType           String?   // web-development, mobile-app, consulting
+  budget                String?   // small, medium, large
+  timeline              String?   // urgent, normal, flexible
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+  
   accounts              Account[]
   sessions              Session[]
 }

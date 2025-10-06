@@ -8,30 +8,40 @@ import SwitchOption from "../SwitchOption";
 import { useState } from "react";
 import MagicLink from "../MagicLink";
 import Loader from "@/components/Common/Loader";
+import { useTranslation } from "@/i18n/TranslationProvider";
 
 const SignUp = () => {
   const router = useRouter();
   const [isPassword, setIsPassword] = useState(false);
   const [loading, setLoading] = useState(false);
+  const { t } = useTranslation();
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    password: "",
+    company: "",
+    phone: "",
+    role: "client",
+    projectType: "",
+    budget: "",
+    timeline: "",
+  });
 
   const handleSubmit = (e: any) => {
     e.preventDefault();
 
     setLoading(true);
-    const data = new FormData(e.currentTarget);
-    const value = Object.fromEntries(data.entries());
-    const finalData = { ...value };
-
+    
     fetch("/api/register", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify(finalData),
+      body: JSON.stringify(formData),
     })
       .then((res) => res.json())
-      .then((data) => {
-        toast.success("Successfully registered");
+        .then((data) => {
+        toast.success(t("auth.signup.success", "Welcome to Bitika! Account created successfully"));
         setLoading(false);
         router.push("/signin");
       })
@@ -74,7 +84,7 @@ const SignUp = () => {
               <span className="z-1 relative my-8 block text-center">
                 <span className="-z-1 absolute left-0 top-1/2 block h-px w-full bg-stroke dark:bg-dark-3"></span>
                 <span className="text-body-secondary relative z-10 inline-block bg-white px-3 text-base dark:bg-dark-2">
-                  OR
+                  {t("auth.or", "OR")}
                 </span>
               </span>
 
@@ -85,39 +95,115 @@ const SignUp = () => {
 
               {isPassword ? (
                 <form onSubmit={handleSubmit}>
-                  <div className="mb-[22px]">
-                    <input
-                      type="text"
-                      placeholder="Name"
-                      name="name"
-                      required
-                      className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
-                    />
+                  {/* Personal Information */}
+                  <div className="mb-4">
+                      <h3 className="mb-3 text-sm font-semibold text-dark dark:text-white text-left">
+                      {t("auth.signup.personalInfo", "Personal Information")}
+                    </h3>
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                      <input
+                        type="text"
+                        placeholder={t("auth.signup.fullName", "Full Name *")}
+                        value={formData.name}
+                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                        required
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      />
+                      <input
+                        type="email"
+                        placeholder={t("auth.signup.email", "Email Address *")}
+                        value={formData.email}
+                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                        required
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      />
+                    </div>
                   </div>
-                  <div className="mb-[22px]">
-                    <input
-                      type="email"
-                      placeholder="Email"
-                      name="email"
-                      required
-                      className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
-                    />
+
+                  {/* Business Information */}
+                  <div className="mb-4">
+                    <h3 className="mb-3 text-sm font-semibold text-dark dark:text-white text-left">
+                      {t("auth.signup.businessInfo", "Business Information")}
+                    </h3>
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                      <input
+                        type="text"
+                        placeholder="Company Name"
+                        value={formData.company}
+                        onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      />
+                      <input
+                        type="tel"
+                        placeholder="Phone Number"
+                        value={formData.phone}
+                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      />
+                    </div>
                   </div>
-                  <div className="mb-[22px]">
-                    <input
+
+                  {/* Project Requirements */}
+                  <div className="mb-4">
+                    <h3 className="mb-3 text-sm font-semibold text-dark dark:text-white text-left">
+                      Project Requirements
+                    </h3>
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                      <select
+                        value={formData.projectType}
+                        onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      >
+                        <option value="">{t("auth.signup.projectType", "Project Type")}</option>
+                        <option value="web-development">Web Development</option>
+                        <option value="mobile-app">Mobile App</option>
+                        <option value="consulting">Consulting</option>
+                        <option value="design">Graphic Design</option>
+                      </select>
+                      <select
+                        value={formData.budget}
+                        onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      >
+                        <option value="">{t("auth.signup.budgetRange", "Budget Range")}</option>
+                        <option value="small">$1,000 - $5,000</option>
+                        <option value="medium">$5,000 - $15,000</option>
+                        <option value="large">$15,000+</option>
+                      </select>
+                      <select
+                        value={formData.timeline}
+                        onChange={(e) => setFormData({ ...formData, timeline: e.target.value })}
+                        className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
+                      >
+                        <option value="">{t("auth.signup.timeline", "Timeline")}</option>
+                        <option value="urgent">Urgent (1-2 weeks)</option>
+                        <option value="normal">Normal (1-2 months)</option>
+                        <option value="flexible">Flexible (3+ months)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  {/* Security */}
+                  <div className="mb-6">
+                    <h3 className="mb-3 text-sm font-semibold text-dark dark:text-white text-left">
+                      {t("auth.signup.security", "Security")}
+                    </h3>
+                      <input
                       type="password"
-                      placeholder="Password"
-                      name="password"
+                      placeholder={t("auth.signup.createPassword", "Create Password *")}
+                      value={formData.password}
+                      onChange={(e) => setFormData({ ...formData, password: e.target.value })}
                       required
                       className="w-full rounded-md border border-stroke bg-transparent px-5 py-3 text-base text-dark outline-none transition placeholder:text-dark-6 focus:border-primary focus-visible:shadow-none dark:border-dark-3 dark:text-white dark:focus:border-primary"
                     />
                   </div>
+
                   <div className="mb-9">
                     <button
                       type="submit"
-                      className="flex w-full cursor-pointer items-center justify-center rounded-md border border-primary bg-primary px-5 py-3 text-base text-white transition duration-300 ease-in-out hover:bg-blue-dark"
+                      className="flex w-full cursor-pointer items-center justify-center rounded-md border border-primary bg-primary px-5 py-3 text-base text-white transition duration-300 ease-in-out hover:bg-primary/90"
                     >
-                      Sign Up {loading && <Loader />}
+                      {t("auth.signup.createButton", "Create Bitika Account")} {loading && <Loader />}
                     </button>
                   </div>
                 </form>

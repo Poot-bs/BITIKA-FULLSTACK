@@ -5,7 +5,16 @@ type EmailPayload = {
   subject: string;
   html: string;
 };
-
+const emailTemplates = {
+  welcome: {
+    subject: "Welcome to Bitika!",
+    html: `
+      <h1>Welcome to Bitika!</h1>
+      <p>Thank you for joining our digital solutions platform.</p>
+      <p>We're excited to help transform your business with technology.</p>
+    `
+  }
+};
 // Replace with your SMTP credentials
 const smtpOptions = {
   host: process.env.EMAIL_SERVER_HOST,

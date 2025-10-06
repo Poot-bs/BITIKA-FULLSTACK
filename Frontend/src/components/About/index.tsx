@@ -1,37 +1,96 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useTranslation } from "@/i18n/TranslationProvider";
 
 const About = () => {
+  const { t } = useTranslation();
+
   return (
     <section
       id="about"
-      className="bg-gray-1 pb-8 pt-20 dark:bg-dark-2 lg:pb-[70px] lg:pt-[120px]"
+      className="relative overflow-hidden bg-gray-1 pb-8 pt-20 dark:bg-dark-2 lg:pb-[70px] lg:pt-[120px]"
     >
-      <div className="container">
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div className="absolute left-0 top-0 h-full w-full">
+          <svg
+            className="h-full w-full"
+            viewBox="0 0 100 100"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <pattern
+                id="grid-about"
+                width="20"
+                height="20"
+                patternUnits="userSpaceOnUse"
+              >
+                <path
+                  d="M 20 0 L 0 0 0 20"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="0.5"
+                />
+              </pattern>
+            </defs>
+            <rect width="100" height="100" fill="url(#grid-about)" />
+          </svg>
+        </div>
+      </div>
+      <div className="container relative z-10">
         <div className="wow fadeInUp" data-wow-delay=".2s">
           <div className="-mx-4 flex flex-wrap items-center">
             <div className="w-full px-4 lg:w-1/2">
               <div className="mb-12 max-w-[540px] lg:mb-0">
                 <h2 className="mb-5 text-3xl font-bold leading-tight text-dark dark:text-white sm:text-[40px] sm:leading-[1.2]">
-                  Brilliant Toolkit to Build Next.js SaaS Websites.
+                  {t("about.title", "Your Partner in Digital Success")}
                 </h2>
                 <p className="mb-10 text-base leading-relaxed text-body-color dark:text-dark-6">
-                  The main thrust is to focus on educating attendees on how to
-                  best protect highly vulnerable business applications with
-                  interactive panel discussions and roundtables led by subject
-                  matter experts.
-                  <br /> <br />
-                  The main thrust is to focus on educating attendees on how to
-                  best protect highly vulnerable business applications with
-                  interactive panel.
+                  {t(
+                    "about.paragraph",
+                    "In today's fast-paced digital world, managing your technical and creative needs shouldn't be a hassle. That's why we created ",
+                  )}
+                  <span className="font-semibold text-primary">© Bitika</span>
+                  {t(
+                    "about.paragraph2",
+                    " - a remote-first digital drop-servicing platform designed to simplify your life with innovative solutions delivered seamlessly online. At © Bitika, we are more than just a service provider - we are your partner in digital success. We believe in empowering individuals and businesses to thrive in a digital-first world, whether you're a startup, a small business, or an individual with a creative project.",
+                  )}
                 </p>
 
                 <Link
-                  href="#"
-                  className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-3 text-center text-base font-medium text-white duration-300 hover:bg-primary/90"
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-primary to-primary/80 px-8 py-4 text-center text-base font-semibold text-white shadow-lg transition-all duration-300 hover:from-primary/90 hover:to-primary hover:shadow-xl hover:-translate-y-1"
                 >
-                  Know More
+                  {t("about.cta", "Get Started Today")}
+                  <svg
+                    className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
                 </Link>
+                
+                {/* Service Highlights */}
+                <div className="mt-12 grid grid-cols-2 gap-4">
+                  <div className="rounded-lg bg-gradient-to-br from-primary/10 to-primary/5 p-4 text-center">
+                    <div className="mb-2 text-2xl font-bold text-primary">4+</div>
+                    <div className="text-sm font-medium text-dark dark:text-white">Core Services</div>
+                  </div>
+                  <div className="rounded-lg bg-gradient-to-br from-primary/10 to-primary/5 p-4 text-center">
+                    <div className="mb-2 text-2xl font-bold text-primary">24/7</div>
+                    <div className="text-sm font-medium text-dark dark:text-white">Support Available</div>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -60,16 +119,16 @@ const About = () => {
                     />
                   </div>
 
-                  <div className="relative z-10 mb-4 flex items-center justify-center overflow-hidden bg-primary px-6 py-12 sm:mb-8 sm:h-[160px] sm:p-5 lg:mb-4 xl:mb-8">
+                  <div className="relative z-10 mb-4 flex items-center justify-center overflow-hidden bg-gradient-to-br from-primary to-primary/80 px-6 py-12 sm:mb-8 sm:h-[160px] sm:p-5 lg:mb-4 xl:mb-8 shadow-lg">
                     <div>
                       <span className="block text-5xl font-extrabold text-white">
-                        09
+                        05
                       </span>
                       <span className="block text-base font-semibold text-white">
-                        We have
+                        Expert Team
                       </span>
                       <span className="block text-base font-medium text-white text-opacity-70">
-                        Years of experience
+                        Dedicated professionals
                       </span>
                     </div>
                     <div>

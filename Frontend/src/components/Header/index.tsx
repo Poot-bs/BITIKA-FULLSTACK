@@ -7,9 +7,12 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import menuData from "./menuData";
+import { useTranslation } from "@/i18n/TranslationProvider";
+import LanguageToggle from "./LanguageToggle";
 
 const Header = () => {
   const { data: session } = useSession();
+  const { t } = useTranslation();
 
   const pathUrl = usePathname();
   // Navbar toggle
@@ -159,7 +162,7 @@ const Header = () => {
                                 pathUrl === menuItem?.path && "text-primary"
                               }`}
                             >
-                              {menuItem.title}
+                              {menuItem.titleKey ? t(menuItem.titleKey, menuItem.title) : menuItem.title}
                             </Link>
                           ) : (
                             <Link
@@ -175,7 +178,7 @@ const Header = () => {
                                 "!text-primary"
                               }`}
                             >
-                              {menuItem.title}
+                              {menuItem.titleKey ? t(menuItem.titleKey, menuItem.title) : menuItem.title}
                             </Link>
                           )}
                         </li>
@@ -186,7 +189,7 @@ const Header = () => {
                               onClick={() => handleSubmenu(index)}
                               className={`ud-menu-scroll flex items-center justify-between py-2 text-base text-dark group-hover:text-primary dark:text-white dark:group-hover:text-primary lg:inline-flex lg:px-0 lg:py-6`}
                             >
-                              {menuItem.title}
+                              {menuItem.titleKey ? t(menuItem.titleKey, menuItem.title) : menuItem.title}
 
                               <span className="pl-1">
                                 <svg
@@ -248,7 +251,7 @@ const Header = () => {
                                     : "text-body-color hover:text-primary dark:text-dark-6 dark:hover:text-primary"
                                 }`}
                               >
-                                {submenuItem.title}
+                                {submenuItem.titleKey ? t(submenuItem.titleKey, submenuItem.title) : submenuItem.title}
                               </Link>
                             ))}
                           </div>
@@ -286,6 +289,8 @@ const Header = () => {
                   </span>
                 </button>
 
+                <LanguageToggle />
+
                 {session?.user ? (
                   <>
                     <p
@@ -300,14 +305,14 @@ const Header = () => {
                         onClick={() => signOut()}
                         className="signUpBtn rounded-lg bg-primary bg-opacity-100 px-6 py-3 text-base font-medium text-white duration-300 ease-in-out hover:bg-opacity-20 hover:text-dark"
                       >
-                        Sign Out
+                        {t("header.signout", "Sign Out")}
                       </button>
                     ) : (
                       <button
                         onClick={() => signOut()}
                         className="signUpBtn rounded-lg bg-white bg-opacity-20 px-6 py-3 text-base font-medium text-white duration-300 ease-in-out hover:bg-opacity-100 hover:text-dark"
                       >
-                        Sign Out
+                        {t("header.signout", "Sign Out")}
                       </button>
                     )}
                   </>
@@ -319,13 +324,13 @@ const Header = () => {
                           href="/signin"
                           className="px-7 py-3 text-base font-medium text-dark hover:opacity-70 dark:text-white"
                         >
-                          Sign In
+                          {t("header.signin", "Sign In")}
                         </Link>
                         <Link
                           href="/signup"
                           className="rounded-lg bg-primary px-6 py-3 text-base font-medium text-white duration-300 ease-in-out hover:bg-primary/90 dark:bg-white/10 dark:hover:bg-white/20"
                         >
-                          Sign Up
+                          {t("header.signup", "Sign Up")}
                         </Link>
                       </>
                     ) : (
@@ -336,7 +341,7 @@ const Header = () => {
                             sticky ? "text-dark dark:text-white" : "text-white"
                           }`}
                         >
-                          Sign In
+                          {t("header.signin", "Sign In")}
                         </Link>
                         <Link
                           href="/signup"
@@ -346,7 +351,7 @@ const Header = () => {
                               : "bg-white/10 hover:bg-white/20"
                           }`}
                         >
-                          Sign Up
+                          {t("header.signup", "Sign Up")}
                         </Link>
                       </>
                     )}

@@ -7,4 +7,7 @@ export type Feature = {
   paragraph: string;
   btn: string;
   btnLink: string;
+  titleKey?: string;
+  paragraphKey?: string;
+  btnKey?: string;
 };

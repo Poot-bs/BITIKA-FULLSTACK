@@ -1,7 +1,11 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useTranslation } from "@/i18n/TranslationProvider";
 
 const Footer = () => {
+  const { t } = useTranslation();
   return (
     <footer
       className="wow fadeInUp relative z-10 bg-[#090E34] pt-20 lg:pt-[100px]"
@@ -21,14 +25,16 @@ const Footer = () => {
                 />
               </Link>
               <p className="mb-8 max-w-[270px] text-base text-gray-7">
-                We create digital experiences for brands and companies by using
-                technology.
+                {t(
+                  "footer.about",
+                  "Bitika delivers innovative digital solutions and problem resolution services. We transform your business challenges into technological opportunities."
+                )}
               </p>
               <div className="-mx-3 flex items-center">
                 <Link
-                  aria-label="social link"
+                  aria-label="Facebook"
                   href="#"
-                  className="px-3 text-gray-7 hover:text-white"
+                  className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
                   <svg
                     width="22"
@@ -42,9 +48,9 @@ const Footer = () => {
                   </svg>
                 </Link>
                 <Link
-                  aria-label="social link"
+                  aria-label="Twitter"
                   href="#"
-                  className="px-3 text-gray-7 hover:text-white"
+                  className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
                   <svg
                     width="22"
@@ -58,9 +64,9 @@ const Footer = () => {
                   </svg>
                 </Link>
                 <Link
-                  aria-label="social link"
+                  aria-label="Instagram"
                   href="#"
-                  className="px-3 text-gray-7 hover:text-white"
+                  className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
                   <svg
                     width="22"
@@ -76,9 +82,9 @@ const Footer = () => {
                   </svg>
                 </Link>
                 <Link
-                  aria-label="social link"
+                  aria-label="LinkedIn"
                   href="#"
-                  className="px-3 text-gray-7 hover:text-white"
+                  className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
                   <svg
                     width="22"
@@ -96,40 +102,40 @@ const Footer = () => {
           </div>
           <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-2/12 xl:w-2/12">
             <div className="mb-10 w-full">
-              <h4 className="mb-9 text-lg font-semibold text-white">
-                About Us
+                <h4 className="mb-9 text-lg font-semibold text-white">
+                {t("footer.quickLinks", "Quick Links")}
               </h4>
               <ul>
                 <li>
                   <Link
                     href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    Home
+                    {t("header.home", "Home")}
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    href="#features"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    Features
+                    {t("footer.features", "Features")}
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    href="#about"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    About
+                    {t("footer.aboutUs", "About Us")}
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    href="#team"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    Testimonial
+                    {t("footer.ourTeam", "Our Team")}
                   </Link>
                 </li>
               </ul>
@@ -138,39 +144,39 @@ const Footer = () => {
           <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-3/12 xl:w-2/12">
             <div className="mb-10 w-full">
               <h4 className="mb-9 text-lg font-semibold text-white">
-                Features
+                {t("footer.ourServices", "Our Services")}
               </h4>
               <ul>
                 <li>
                   <Link
                     href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    How it works
+                    {t("footer.webDevelopment", "Web Development")}
                   </Link>
                 </li>
                 <li>
                   <Link
                     href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    Privacy policy
+                    {t("footer.mobileApps", "Mobile Apps")}
                   </Link>
                 </li>
                 <li>
                   <Link
                     href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    Terms of Service
+                    {t("footer.digitalSolutions", "Digital Solutions")}
                   </Link>
                 </li>
                 <li>
                   <Link
                     href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
+                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
                   >
-                    Refund policy
+                    {t("footer.consulting", "Consulting")}
                   </Link>
                 </li>
               </ul>
@@ -179,40 +185,27 @@ const Footer = () => {
           <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-3/12 xl:w-2/12">
             <div className="mb-10 w-full">
               <h4 className="mb-9 text-lg font-semibold text-white">
-                Our Products
+                {t("footer.contactInfo", "Contact Info")}
               </h4>
               <ul>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    LineIcons
-                  </Link>
+                <li className="mb-3 flex items-center text-base text-gray-7">
+                  <svg className="mr-3 h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  info@bitika.com
                 </li>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    Next.js Templates
-                  </Link>
+                <li className="mb-3 flex items-center text-base text-gray-7">
+                  <svg className="mr-3 h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  +1 (555) 123-4567
                 </li>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    TailAdmin
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    PlainAdmin
-                  </Link>
+                <li className="mb-3 flex items-center text-base text-gray-7">
+                  <svg className="mr-3 h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  New York, USA
                 </li>
               </ul>
             </div>
@@ -220,42 +213,21 @@ const Footer = () => {
           <div className="w-full px-4 md:w-2/3 lg:w-6/12 xl:w-3/12">
             <div className="mb-10 w-full">
               <h4 className="mb-9 text-lg font-semibold text-white">
-                Useful Links
+                {t("footer.newsletter", "Newsletter")}
               </h4>
-              <ul>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    FAQ
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    Blogs
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    Support
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="#"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary"
-                  >
-                    About
-                  </Link>
-                </li>
-              </ul>
+              <p className="mb-6 text-base text-gray-7">
+                {t("footer.newsDesc", "Stay updated with our latest digital solutions and tech insights.")}
+              </p>
+              <div className="flex flex-col sm:flex-row">
+                <input
+                  type="email"
+                  placeholder={t("footer.emailPlaceholder", "Enter your email")}
+                  className="mb-3 flex-1 rounded-l-lg border border-gray-600 bg-transparent px-4 py-3 text-white placeholder-gray-400 focus:border-primary focus:outline-none sm:mb-0"
+                />
+                <button className="rounded-r-lg bg-primary px-6 py-3 font-semibold text-white transition-colors duration-300 hover:bg-primary/90">
+                  {t("footer.subscribe", "Subscribe")}
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -291,14 +263,19 @@ const Footer = () => {
             <div className="w-full px-4 md:w-1/3 lg:w-1/2">
               <div className="my-1 flex justify-center md:justify-end">
                 <p className="text-base text-gray-7">
-                  Designed and Developed by{" "}
+                  © 2024 Bitika. All rights reserved.{" "}
                   <Link
-                    href="https://tailgrids.com"
-                    rel="nofollow noopner noreferrer"
-                    target="_blank"
-                    className="text-gray-1 hover:underline"
+                    href="#"
+                    className="text-gray-1 hover:underline transition-colors duration-300"
                   >
-                    TailGrids and Next.js Templates
+                    Privacy Policy
+                  </Link>
+                  {" | "}
+                  <Link
+                    href="#"
+                    className="text-gray-1 hover:underline transition-colors duration-300"
+                  >
+                    Terms of Service
                   </Link>
                 </p>
               </div>

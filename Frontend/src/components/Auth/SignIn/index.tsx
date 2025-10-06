@@ -9,9 +9,11 @@ import SocialSignIn from "../SocialSignIn";
 import SwitchOption from "../SwitchOption";
 import MagicLink from "../MagicLink";
 import Loader from "@/components/Common/Loader";
+import { useTranslation } from "@/i18n/TranslationProvider";
 
 const Signin = () => {
   const router = useRouter();
+  const { t } = useTranslation();
 
   const [loginData, setLoginData] = useState({
     email: "",
@@ -36,7 +38,7 @@ const Signin = () => {
         }
 
         if (callback?.ok && !callback?.error) {
-          toast.success("Login successful");
+          toast.success(t("auth.signin.success", "Login successful"));
           setLoading(false);
           router.push("/");
         }
@@ -95,7 +97,7 @@ const Signin = () => {
                   <div className="mb-[22px]">
                     <input
                       type="email"
-                      placeholder="Email"
+                        placeholder={t("auth.signin.emailPlaceholder", "Email")}
                       onChange={(e) =>
                         setLoginData({ ...loginData, email: e.target.value })
                       }
@@ -105,7 +107,7 @@ const Signin = () => {
                   <div className="mb-[22px]">
                     <input
                       type="password"
-                      placeholder="Password"
+                      placeholder={t("auth.signin.passwordPlaceholder", "Password")}
                       onChange={(e) =>
                         setLoginData({ ...loginData, password: e.target.value })
                       }
@@ -118,7 +120,7 @@ const Signin = () => {
                       type="submit"
                       className="flex w-full cursor-pointer items-center justify-center rounded-md border border-primary bg-primary px-5 py-3 text-base text-white transition duration-300 ease-in-out hover:bg-primary/90"
                     >
-                      Sign In {loading && <Loader />}
+                      {t("auth.signin.button", "Sign In")} {loading && <Loader />}
                     </button>
                   </div>
                 </form>
@@ -130,12 +132,12 @@ const Signin = () => {
                 href="/forgot-password"
                 className="mb-2 inline-block text-base text-dark hover:text-primary dark:text-white dark:hover:text-primary"
               >
-                Forget Password?
+                {t("auth.signin.forgotPassword", "Forget Password?")}
               </Link>
               <p className="text-body-secondary text-base">
-                Not a member yet?{" "}
+                {t("auth.signin.notMember", "Not a member yet?")}{" "}
                 <Link href="/signup" className="text-primary hover:underline">
-                  Sign Up
+                  {t("auth.signup.link", "Sign Up")}
                 </Link>
               </p>
 

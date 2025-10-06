@@ -4,14 +4,14 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Contact Page | Play SaaS Starter Kit and Boilerplate for Next.js",
-  description: "This is contact page description",
+    "Contact Us | Bitika - Digital Solutions & Support",
+  description: "Get in touch with Bitika for software licensing, technical support, creative services, and IT training solutions",
 };
 
 const ContactPage = () => {
   return (
     <>
-      <Breadcrumb pageName="Contact Page" />
+      <Breadcrumb pageName="Contact Us" />
 
       <Contact />
     </>

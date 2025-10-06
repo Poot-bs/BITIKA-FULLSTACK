@@ -5,18 +5,18 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Pricing Page | Play SaaS Starter Kit and Boilerplate for Next.js",
-  description: "This is pricing page description",
+    "Services | Bitika - Digital Solutions & Problem Resolution",
+  description: "Comprehensive digital services and problem-solving solutions for your business needs",
 };
 
-const PricingPage = () => {
+const ServicesPage = () => {
   return (
     <>
-      <Breadcrumb pageName="Pricing Page" />
+      <Breadcrumb pageName="Our Services" />
       <Pricing />
       <Faq />
     </>
   );
 };
 
-export default PricingPage;
+export default ServicesPage;
