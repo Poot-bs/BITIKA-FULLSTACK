@@ -13,8 +13,8 @@ const Footer = () => {
     >
       <div className="container">
         <div className="-mx-4 flex flex-wrap">
-          <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-4/12 xl:w-3/12">
-            <div className="mb-10 w-full">
+          <div className="order-last w-full px-4">
+            <div className="mb-0 mt-0 flex w-full flex-col items-center justify-center">
               <Link href="/" className="mb-6 inline-block max-w-[160px]">
                 <Image
                   src="/images/logo/logo-white.svg"
@@ -24,16 +24,12 @@ const Footer = () => {
                   className="max-w-full"
                 />
               </Link>
-              <p className="mb-8 max-w-[270px] text-base text-gray-7">
-                {t(
-                  "footer.about",
-                  "Bitika delivers innovative digital solutions and problem resolution services. We transform your business challenges into technological opportunities."
-                )}
-              </p>
-              <div className="-mx-3 flex items-center">
+              <div className="-mx-3 flex items-center justify-center">
                 <Link
                   aria-label="Facebook"
-                  href="#"
+                  href="https://www.facebook.com/people/Bit-Ika/pfbid02xPatUzNsvw6UEzni1NEJn2pNQvAuCu6L9D1Daj5BGBFe6QTzmT4XqNQ7pywGziFwl/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
                   <svg
@@ -48,24 +44,25 @@ const Footer = () => {
                   </svg>
                 </Link>
                 <Link
-                  aria-label="Twitter"
-                  href="#"
+                  aria-label="Discord"
+                  href="https://discord.gg/QQnKgg2X"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 22 22"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="fill-current"
-                  >
-                    <path d="M20.1236 5.91236C20.2461 5.76952 20.0863 5.58286 19.905 5.64972C19.5004 5.79896 19.1306 5.8974 18.5837 5.95817C19.2564 5.58362 19.5693 5.04828 19.8237 4.39259C19.885 4.23443 19.7 4.09092 19.5406 4.16647C18.8931 4.47345 18.1945 4.70121 17.4599 4.83578C16.7338 4.11617 15.6988 3.6665 14.5539 3.6665C12.3554 3.6665 10.5725 5.32454 10.5725 7.36908C10.5725 7.65933 10.6081 7.94206 10.6752 8.21276C7.51486 8.06551 4.6968 6.71359 2.73896 4.64056C2.60477 4.49848 2.36128 4.51734 2.27772 4.69063C2.05482 5.15296 1.93056 5.66584 1.93056 6.20582C1.93056 7.49014 2.6332 8.62331 3.70132 9.28732C3.22241 9.27293 2.76441 9.17961 2.34234 9.02125C2.13684 8.94416 1.90127 9.07964 1.92888 9.28686C2.14084 10.8781 3.42915 12.1909 5.09205 12.5011C4.75811 12.586 4.40639 12.6311 4.04253 12.6311C3.95431 12.6311 3.86685 12.6284 3.78019 12.6231C3.55967 12.6094 3.38044 12.8067 3.47499 12.9954C4.09879 14.2404 5.44575 15.1096 7.0132 15.1367C5.65077 16.13 3.93418 16.7218 2.06882 16.7218C1.83882 16.7218 1.74015 17.0175 1.9442 17.1178C3.52016 17.8924 5.31487 18.3332 7.22182 18.3332C14.545 18.3332 18.549 12.6914 18.549 7.79843C18.549 7.63827 18.545 7.47811 18.5377 7.31945C19.1321 6.92012 19.6664 6.44528 20.1236 5.91236Z" />
-                  </svg>
+                  <Image
+                    src="/images/footer/discord-icon.webp"
+                    alt="Discord icon"
+                    width={22}
+                    height={22}
+                    className="h-[22px] w-[22px] object-cover"
+                  />
                 </Link>
                 <Link
                   aria-label="Instagram"
-                  href="#"
+                  href="https://www.instagram.com/the_bitika"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group px-3 text-gray-7 transition-all duration-300 hover:text-primary hover:scale-110"
                 >
                   <svg
@@ -100,8 +97,8 @@ const Footer = () => {
               </div>
             </div>
           </div>
-          <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-2/12 xl:w-2/12">
-            <div className="mb-10 w-full">
+          <div className="w-full px-4 sm:w-1/2 lg:w-3/12">
+            <div className="mb-5 w-full">
                 <h4 className="mb-9 text-lg font-semibold text-white">
                 {t("footer.quickLinks", "Quick Links")}
               </h4>
@@ -130,19 +127,11 @@ const Footer = () => {
                     {t("footer.aboutUs", "About Us")}
                   </Link>
                 </li>
-                <li>
-                  <Link
-                    href="#team"
-                    className="mb-3 inline-block text-base text-gray-7 hover:text-primary transition-colors duration-300"
-                  >
-                    {t("footer.ourTeam", "Our Team")}
-                  </Link>
-                </li>
               </ul>
             </div>
           </div>
-          <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-3/12 xl:w-2/12">
-            <div className="mb-10 w-full">
+          <div className="w-full px-4 sm:w-1/2 lg:w-3/12">
+            <div className="mb-5 w-full">
               <h4 className="mb-9 text-lg font-semibold text-white">
                 {t("footer.ourServices", "Our Services")}
               </h4>
@@ -182,36 +171,43 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="w-full px-4 sm:w-1/2 md:w-1/2 lg:w-3/12 xl:w-2/12">
-            <div className="mb-10 w-full">
+          <div className="w-full px-4 sm:w-1/2 lg:w-3/12">
+            <div className="mb-5 w-full">
               <h4 className="mb-9 text-lg font-semibold text-white">
                 {t("footer.contactInfo", "Contact Info")}
               </h4>
               <ul>
-                <li className="mb-3 flex items-center text-base text-gray-7">
-                  <svg className="mr-3 h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                  </svg>
-                  info@bitika.com
-                </li>
+              <li className="mb-3 flex items-center gap-3 text-base text-gray-7">
+  <svg
+    className="h-5 w-5 flex-shrink-0 text-primary"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+      d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+    />
+  </svg>
+
+  <span className="break-words">
+    bitikaofficial@gmail.com
+  </span>
+</li>
+
                 <li className="mb-3 flex items-center text-base text-gray-7">
                   <svg className="mr-3 h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
                   +1 (555) 123-4567
                 </li>
-                <li className="mb-3 flex items-center text-base text-gray-7">
-                  <svg className="mr-3 h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
-                  New York, USA
-                </li>
               </ul>
             </div>
           </div>
-          <div className="w-full px-4 md:w-2/3 lg:w-6/12 xl:w-3/12">
-            <div className="mb-10 w-full">
+          <div className="w-full px-4 sm:w-1/2 lg:w-3/12">
+            <div className="mb-5 w-full">
               <h4 className="mb-9 text-lg font-semibold text-white">
                 {t("footer.newsletter", "Newsletter")}
               </h4>
@@ -233,7 +229,7 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="mt-12 border-t border-[#8890A4] border-opacity-40 py-8 lg:mt-[60px]">
+      <div className="mt-4 border-t border-[#8890A4] border-opacity-40 py-8 lg:mt-[28px]">
         <div className="container">
           <div className="-mx-4 flex flex-wrap">
             <div className="w-full px-4 md:w-2/3 lg:w-1/2">
